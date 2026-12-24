@@ -56,11 +56,6 @@ const rawProfile: Profile = {
   peerlist: "https://peerlist.io/mohanariyan/resume",
   reddit: "https://www.reddit.com/user/Mohanapriyan4506/?screen_view_count=1",
   resumeFile: "/resume.pdf",
-  nowStatus: {
-    label: "NOW",
-    project: "ReCircuit",
-    description: "Building structured, reliable workflows on a live canvas.",
-  },
   heroMetrics: [
     { value: 4, suffix: "+", label: "Projects built" },
     { value: 3, suffix: "", label: "Internships" },
