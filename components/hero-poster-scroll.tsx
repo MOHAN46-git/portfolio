@@ -106,15 +106,15 @@ export function HeroPosterScroll() {
         <img
           src={FRAME_PATHS[0]}
           alt=""
-          className="h-full w-full object-cover opacity-35"
+          className="h-full w-full object-cover opacity-85"
         />
       ) : (
         <canvas
           ref={canvasRef}
-          className="h-full w-full object-cover opacity-35"
+          className="h-full w-full object-cover opacity-85"
         />
       )}
-      <div className="absolute inset-0 bg-gradient-to-b from-bg/75 via-bg/55 to-bg/85" />
+      <div className="absolute inset-0 bg-gradient-to-b from-bg/25 via-bg/10 to-bg/40" />
     </div>
   );
 }
