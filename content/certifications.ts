@@ -14,6 +14,17 @@ export type Certification = z.infer<typeof certificationSchema>;
 
 const rawCertifications: Certification[] = [
   {
+    id: "internship-certificate",
+    title: "Internship Certificate",
+    file: "/certificates/MOHANAPRIYAN_K_Internship_Certificate.pdf",
+  },
+  {
+    id: "certificate-screenshot-1",
+    title: "Certificate",
+    date: "2026",
+    file: "/certificates/Screenshot%202026-10-17%20164105.png",
+  },
+  {
     id: "automate-n8n",
     title: "Automate everything with n8n",
   },
