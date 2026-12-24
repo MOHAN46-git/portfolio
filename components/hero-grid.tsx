@@ -2,7 +2,7 @@ export function HeroGrid() {
   return (
     <div
       aria-hidden="true"
-      className="pointer-events-none absolute inset-0 overflow-hidden bg-bg"
+      className="pointer-events-none absolute inset-0 overflow-hidden bg-transparent"
       style={{ perspective: "900px" }}
     >
       {/* Radial red glow */}

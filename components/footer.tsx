@@ -17,7 +17,7 @@ export function Footer() {
   const prefersReducedMotion = useReducedMotion();
 
   return (
-    <footer className="relative overflow-hidden border-t border-line bg-bg">
+    <footer className="relative overflow-hidden border-t border-line bg-bg/60">
       <div className="mx-auto flex max-w-[1280px] flex-col items-center px-6 py-20 md:px-16">
         {/* Circular AgentCursor swarm */}
         <div className="relative flex h-48 w-48 items-center justify-center">

@@ -25,14 +25,14 @@ export default function HomePage() {
   ].filter((item): item is { label: string; href: string } => item !== null);
 
   return (
-    <div id="top" className="min-h-screen bg-bg text-text">
+    <div id="top" className="relative min-h-screen bg-bg text-text">
+      <HeroPosterScroll />
       <Preloader monogram={profile.monogram} />
       <Navbar items={navItems} />
 
-      <main>
+      <main className="relative z-10">
         <Hero />
         <TechMarquee />
-        <HeroPosterScroll />
         <About />
         <Projects />
         <Experience />
@@ -41,7 +41,9 @@ export default function HomePage() {
         <Contact />
       </main>
 
-      <Footer />
+      <div className="relative z-10">
+        <Footer />
+      </div>
     </div>
   );
 }

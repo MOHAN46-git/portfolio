@@ -18,16 +18,12 @@ const FRAME_PATHS = FRAME_NUMBERS.map(
 );
 
 export function HeroPosterScroll() {
-  const containerRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const imagesRef = useRef<HTMLImageElement[]>([]);
   const lastFrameRef = useRef<number>(-1);
   const prefersReducedMotion = useReducedMotion();
 
-  const { scrollYProgress } = useScroll({
-    target: containerRef,
-    offset: ["start start", "end end"],
-  });
+  const { scrollYProgress } = useScroll();
 
   const drawFrame = (index: number) => {
     const canvas = canvasRef.current;
@@ -47,7 +43,6 @@ export function HeroPosterScroll() {
       canvas.height = targetH;
     }
 
-    // Cover-fit image into canvas
     const imgRatio = img.naturalWidth / img.naturalHeight;
     const canvasRatio = targetW / targetH;
     let drawW = targetW;
@@ -102,48 +97,24 @@ export function HeroPosterScroll() {
     }
   });
 
-  if (prefersReducedMotion) {
-    return (
-      <section
-        aria-label="Portrait showcase"
-        className="relative w-full overflow-hidden border-b border-line bg-bg"
-      >
-        <div className="relative mx-auto max-w-[1280px] aspect-[16/9]">
-          <img
-            src={FRAME_PATHS[0]}
-            alt=""
-            aria-hidden="true"
-            className="h-full w-full object-cover opacity-80"
-          />
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0 bg-gradient-to-t from-bg via-transparent to-bg"
-          />
-        </div>
-      </section>
-    );
-  }
-
   return (
-    <div ref={containerRef} className="relative h-[220vh] w-full bg-bg">
-      <section
-        aria-label="Scroll-driven portrait sequence"
-        className="sticky top-0 flex h-screen w-full items-center justify-center overflow-hidden bg-bg"
-      >
+    <div
+      aria-hidden="true"
+      className="pointer-events-none fixed inset-0 z-0 overflow-hidden bg-bg"
+    >
+      {prefersReducedMotion ? (
+        <img
+          src={FRAME_PATHS[0]}
+          alt=""
+          className="h-full w-full object-cover opacity-35"
+        />
+      ) : (
         <canvas
           ref={canvasRef}
-          aria-hidden="true"
-          className="h-full w-full object-cover opacity-85"
+          className="h-full w-full object-cover opacity-35"
         />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-gradient-to-t from-bg via-transparent to-bg"
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-bg/70 via-transparent to-bg/70"
-        />
-      </section>
+      )}
+      <div className="absolute inset-0 bg-gradient-to-b from-bg/75 via-bg/55 to-bg/85" />
     </div>
   );
 }

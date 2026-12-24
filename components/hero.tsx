@@ -12,7 +12,7 @@ export function Hero() {
   const prefersReducedMotion = useReducedMotion();
 
   return (
-    <section className="relative flex min-h-screen w-full items-center overflow-hidden bg-bg pt-24 pb-20">
+    <section className="relative flex min-h-screen w-full items-center overflow-hidden bg-transparent pt-24 pb-20">
       <HeroGrid />
 
       {/* Subtle floating multiplayer cursors (3 on mobile, 4 on desktop) */}
