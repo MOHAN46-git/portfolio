@@ -8,7 +8,12 @@ const EASE = [0.22, 1, 0.36, 1] as const;
 
 function isImagePath(path?: string) {
   if (!path) return false;
-  return /\.(png|jpe?g|webp|gif)$/i.test(path);
+  return /\.(png|jpe?g|webp|gif|avif|svg|bmp|jfif)$/i.test(path);
+}
+
+function isPdfPath(path?: string) {
+  if (!path) return false;
+  return /\.pdf$/i.test(path);
 }
 
 export function Certifications() {
@@ -64,10 +69,17 @@ export function Certifications() {
                       loading="lazy"
                       className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
                     />
+                  ) : isPdfPath(cert.file) ? (
+                    <iframe
+                      src={`${cert.file}#toolbar=0&navpanes=0&scrollbar=0`}
+                      title={cert.title}
+                      loading="lazy"
+                      className="pointer-events-none h-full w-full bg-surface"
+                    />
                   ) : (
                     <div className="flex h-full w-full items-center justify-center px-3 text-center">
                       <span className="font-body text-[11px] uppercase tracking-wider text-muted/70">
-                        {cert.file ? "PDF Certificate" : "Image Slot"}
+                        {cert.file ? "Certificate File" : "Image Slot"}
                       </span>
                     </div>
                   )}
