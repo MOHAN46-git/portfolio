@@ -2,6 +2,7 @@ import { Preloader } from "@/components/preloader";
 import { Navbar } from "@/components/navbar";
 import { Hero } from "@/components/hero";
 import { TechMarquee } from "@/components/tech-marquee";
+import { HeroPosterScroll } from "@/components/hero-poster-scroll";
 import { About } from "@/components/about";
 import { Projects } from "@/components/projects";
 import { Experience } from "@/components/experience";
@@ -31,6 +32,7 @@ export default function HomePage() {
       <main>
         <Hero />
         <TechMarquee />
+        <HeroPosterScroll />
         <About />
         <Projects />
         <Experience />
