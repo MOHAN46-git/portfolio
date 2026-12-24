@@ -8,12 +8,14 @@ import { Projects } from "@/components/projects";
 import { Experience } from "@/components/experience";
 import { Mantra } from "@/components/mantra";
 import { Toolkit } from "@/components/toolkit";
+import { Certifications } from "@/components/certifications";
 import { Contact } from "@/components/contact";
 import { Footer } from "@/components/footer";
 import { profile } from "@/content/profile";
 import { projects } from "@/content/projects";
 import { experience } from "@/content/experience";
 import { toolkitGroups } from "@/content/toolkit";
+import { certifications } from "@/content/certifications";
 
 export default function HomePage() {
   const navItems = [
@@ -21,6 +23,9 @@ export default function HomePage() {
     projects.length > 0 ? { label: "Projects", href: "#work" } : null,
     experience.length > 0 ? { label: "Experience", href: "#experience" } : null,
     toolkitGroups.length > 0 ? { label: "Toolkit", href: "#toolkit" } : null,
+    certifications.length > 0
+      ? { label: "Certifications", href: "#certifications" }
+      : null,
     { label: "Contact", href: "#contact" },
   ].filter((item): item is { label: string; href: string } => item !== null);
 
@@ -38,6 +43,7 @@ export default function HomePage() {
         <Experience />
         <Mantra />
         <Toolkit />
+        <Certifications />
         <Contact />
       </main>
 
