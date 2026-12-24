@@ -54,7 +54,7 @@ export function Hero() {
               <span>{AVAILABILITY_LABELS[profile.availability]}</span>
             </div>
 
-            <h1 className="font-display text-[56px] uppercase leading-[0.98] tracking-tight text-text sm:text-[72px] lg:text-[92px]">
+            <h1 className="font-display text-[56px] uppercase leading-[0.98] tracking-tight text-text mix-blend-difference sm:text-[72px] lg:text-[92px]">
               {profile.role}
             </h1>
 

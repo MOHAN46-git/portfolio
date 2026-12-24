@@ -29,12 +29,12 @@ export function HeroGrid() {
         }}
       />
 
-      {/* Top/bottom linear fade mask */}
+      {/* Soft vignette fade */}
       <div
         className="absolute inset-0"
         style={{
           background:
-            "linear-gradient(to bottom, #000000 0%, transparent 18%, transparent 76%, #000000 100%)",
+            "linear-gradient(to bottom, rgba(0,0,0,0.35) 0%, transparent 20%, transparent 80%, rgba(0,0,0,0.45) 100%)",
         }}
       />
     </div>
