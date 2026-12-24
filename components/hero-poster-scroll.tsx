@@ -18,6 +18,7 @@ const FRAME_PATHS = FRAME_NUMBERS.map(
 );
 
 export function HeroPosterScroll() {
+  const containerRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const imagesRef = useRef<HTMLImageElement[]>([]);
   const lastFrameRef = useRef<number>(-1);
@@ -43,6 +44,7 @@ export function HeroPosterScroll() {
       canvas.height = targetH;
     }
 
+    // Cover-fit image cleanly across any device aspect ratio
     const imgRatio = img.naturalWidth / img.naturalHeight;
     const canvasRatio = targetW / targetH;
     let drawW = targetW;
@@ -81,8 +83,19 @@ export function HeroPosterScroll() {
       const index = Math.max(0, lastFrameRef.current);
       drawFrame(index);
     };
+
+    const observer = new ResizeObserver(handleResize);
+    if (containerRef.current) {
+      observer.observe(containerRef.current);
+    }
+
     window.addEventListener("resize", handleResize);
-    return () => window.removeEventListener("resize", handleResize);
+    window.addEventListener("orientationchange", handleResize);
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("resize", handleResize);
+      window.removeEventListener("orientationchange", handleResize);
+    };
   }, [prefersReducedMotion]);
 
   useMotionValueEvent(scrollYProgress, "change", (latest) => {
@@ -99,6 +112,7 @@ export function HeroPosterScroll() {
 
   return (
     <div
+      ref={containerRef}
       aria-hidden="true"
       className="pointer-events-none fixed inset-0 z-0 overflow-hidden bg-bg"
     >
@@ -106,12 +120,12 @@ export function HeroPosterScroll() {
         <img
           src={FRAME_PATHS[0]}
           alt=""
-          className="h-full w-full object-cover opacity-85 md:translate-x-[5cm]"
+          className="h-full w-full object-cover object-center opacity-85 md:translate-x-[10%]"
         />
       ) : (
         <canvas
           ref={canvasRef}
-          className="h-full w-full object-cover opacity-85 md:translate-x-[5cm]"
+          className="h-full w-full opacity-85 md:translate-x-[10%]"
         />
       )}
       <div className="absolute inset-0 bg-gradient-to-b from-bg/25 via-bg/10 to-bg/40" />

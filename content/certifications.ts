@@ -19,10 +19,10 @@ const rawCertifications: Certification[] = [
     file: "/certificates/MOHANAPRIYAN_K_Internship_Certificate.pdf",
   },
   {
-    id: "certificate-screenshot-1",
+    id: "certificate-2026-10-17",
     title: "Certificate",
-    date: "2026",
-    file: "/certificates/Screenshot%202026-10-17%20164105.png",
+    date: "Oct 2026",
+    file: "/certificates/Screenshot 2026-10-17 164105.png",
   },
   {
     id: "automate-n8n",
