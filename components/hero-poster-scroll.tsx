@@ -107,11 +107,13 @@ export function HeroPosterScroll() {
           src={FRAME_PATHS[0]}
           alt=""
           className="h-full w-full object-cover opacity-85"
+          style={{ transform: "translateX(5cm)" }}
         />
       ) : (
         <canvas
           ref={canvasRef}
           className="h-full w-full object-cover opacity-85"
+          style={{ transform: "translateX(5cm)" }}
         />
       )}
       <div className="absolute inset-0 bg-gradient-to-b from-bg/25 via-bg/10 to-bg/40" />
