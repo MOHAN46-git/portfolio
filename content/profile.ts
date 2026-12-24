@@ -42,7 +42,7 @@ export type Profile = z.infer<typeof profileSchema>;
 
 const rawProfile: Profile = {
   name: "MOHANAPRIYAN K",
-  monogram: "MK",
+  monogram: "M",
   role: "Agentic AI Engineer",
   pitch: "Designing reliable multi-agent systems that move from prototype to production.",
   summary:

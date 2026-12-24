@@ -11,7 +11,7 @@ const ORBIT_CURSORS = [
   { label: "EVAL", angle: 270 },
 ];
 
-export function Preloader({ monogram = "MK" }: { monogram?: string }) {
+export function Preloader({ monogram = "M" }: { monogram?: string }) {
   const prefersReducedMotion = useReducedMotion();
   const [visible, setVisible] = useState(true);
 
