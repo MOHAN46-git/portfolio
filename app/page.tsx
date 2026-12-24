@@ -1,0 +1,45 @@
+import { Preloader } from "@/components/preloader";
+import { Navbar } from "@/components/navbar";
+import { Hero } from "@/components/hero";
+import { TechMarquee } from "@/components/tech-marquee";
+import { About } from "@/components/about";
+import { Projects } from "@/components/projects";
+import { Experience } from "@/components/experience";
+import { Mantra } from "@/components/mantra";
+import { Toolkit } from "@/components/toolkit";
+import { Contact } from "@/components/contact";
+import { Footer } from "@/components/footer";
+import { profile } from "@/content/profile";
+import { projects } from "@/content/projects";
+import { experience } from "@/content/experience";
+import { toolkitGroups } from "@/content/toolkit";
+
+export default function HomePage() {
+  const navItems = [
+    { label: "About", href: "#about" },
+    projects.length > 0 ? { label: "Projects", href: "#work" } : null,
+    experience.length > 0 ? { label: "Experience", href: "#experience" } : null,
+    toolkitGroups.length > 0 ? { label: "Toolkit", href: "#toolkit" } : null,
+    { label: "Contact", href: "#contact" },
+  ].filter((item): item is { label: string; href: string } => item !== null);
+
+  return (
+    <div id="top" className="min-h-screen bg-bg text-text">
+      <Preloader monogram={profile.monogram} />
+      <Navbar items={navItems} />
+
+      <main>
+        <Hero />
+        <TechMarquee />
+        <About />
+        <Projects />
+        <Experience />
+        <Mantra />
+        <Toolkit />
+        <Contact />
+      </main>
+
+      <Footer />
+    </div>
+  );
+}
