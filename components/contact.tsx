@@ -117,6 +117,16 @@ export function Contact() {
 
           {socialLinks.length > 0 && (
             <div className="mt-8 flex flex-wrap gap-3">
+              {contact.whatsapp && (
+                <a
+                  href={`https://wa.me/${contact.whatsapp.replace(/\D/g, "")}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded-chip bg-accent px-4 py-1.5 text-xs font-medium text-text transition-opacity hover:opacity-90"
+                >
+                  WhatsApp
+                </a>
+              )}
               {socialLinks.map((link) => (
                 <a
                   key={link.label}
