@@ -23,9 +23,6 @@ export default function HomePage() {
     projects.length > 0 ? { label: "Projects", href: "#work" } : null,
     experience.length > 0 ? { label: "Experience", href: "#experience" } : null,
     toolkitGroups.length > 0 ? { label: "Toolkit", href: "#toolkit" } : null,
-    certifications.length > 0
-      ? { label: "Certifications", href: "#certifications" }
-      : null,
     { label: "Contact", href: "#contact" },
   ].filter((item): item is { label: string; href: string } => item !== null);
 

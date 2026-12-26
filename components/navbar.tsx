@@ -13,7 +13,6 @@ const DEFAULT_NAV_ITEMS: NavItem[] = [
   { label: "Projects", href: "#work" },
   { label: "Experience", href: "#experience" },
   { label: "Toolkit", href: "#toolkit" },
-  { label: "Certifications", href: "#certifications" },
   { label: "Contact", href: "#contact" },
 ];
 

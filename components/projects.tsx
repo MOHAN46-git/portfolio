@@ -38,13 +38,14 @@ export function Projects() {
             key={project.id}
             initial={prefersReducedMotion ? false : { opacity: 0, y: 16 }}
             whileInView={{ opacity: 1, y: 0 }}
+            whileHover={prefersReducedMotion ? undefined : { y: -4, scale: 1.01 }}
             viewport={{ once: true, amount: 0.25 }}
             transition={{
-              duration: 0.5,
-              delay: prefersReducedMotion ? 0 : index * 0.06,
+              duration: 0.35,
+              delay: prefersReducedMotion ? 0 : index * 0.05,
               ease: EASE,
             }}
-            className="group flex flex-col justify-between gap-4 py-6 transition-colors hover:bg-surface/60 sm:px-4 md:flex-row md:items-center"
+            className="group flex flex-col justify-between gap-4 rounded-btn py-6 transition-colors hover:bg-surface/80 sm:px-4 md:flex-row md:items-center"
           >
             <div className="flex items-start gap-4 md:items-center">
               <span className="font-body text-xs text-muted tabular-nums">

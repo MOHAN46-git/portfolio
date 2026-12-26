@@ -18,6 +18,13 @@ export const projectSchema = z.object({
     "Other",
   ]),
   tech: z.array(z.string().min(1)),
+  skills: z
+    .object({
+      soft: z.array(z.string().min(1)).optional(),
+      technical: z.array(z.string().min(1)).optional(),
+      professional: z.array(z.string().min(1)).optional(),
+    })
+    .optional(),
   screenshots: z.array(
     z.object({
       path: z.string().min(1),
@@ -50,6 +57,11 @@ const rawProjects: Project[] = [
     outcomeBadge: "Building now",
     category: "Multi-agent",
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    skills: {
+      soft: ["Problem Solving", "Critical Thinking"],
+      technical: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
+      professional: ["System Design", "Product Thinking"],
+    },
     screenshots: [],
     links: {
       github: "https://github.com/MOHAN46-git/recircuit",
@@ -72,6 +84,11 @@ const rawProjects: Project[] = [
     outcomeBadge: "Verified flow",
     category: "Automation",
     tech: ["Web App", "UI/UX Design", "JavaScript", "Figma"],
+    skills: {
+      soft: ["User Empathy", "Communication"],
+      technical: ["JavaScript", "UI/UX Design", "Figma"],
+      professional: ["Prototyping", "Workflow Design"],
+    },
     screenshots: [],
     links: {
       github: "https://github.com/MOHAN46-git/safepay",
@@ -94,6 +111,11 @@ const rawProjects: Project[] = [
     outcomeBadge: "Shipped",
     category: "Automation",
     tech: ["HTML", "CSS", "JavaScript", "Bootstrap", "Firebase", "Figma"],
+    skills: {
+      soft: ["Collaboration", "Time Management"],
+      technical: ["HTML", "CSS", "JavaScript", "Bootstrap", "Firebase"],
+      professional: ["Agile Execution", "UI Handoff"],
+    },
     screenshots: [],
     links: {
       github: "https://github.com/MOHAN46-git/student-teacher-booking",

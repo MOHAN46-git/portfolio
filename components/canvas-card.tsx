@@ -19,13 +19,14 @@ export function CanvasCard({
     <motion.div
       initial={prefersReducedMotion ? false : { opacity: 0, scale: 0.96 }}
       whileInView={{ opacity: 1, scale: 1 }}
+      whileHover={prefersReducedMotion ? undefined : { y: -5, scale: 1.02 }}
       viewport={{ once: true, amount: 0.25 }}
       transition={{
-        duration: 0.5,
+        duration: 0.35,
         delay: prefersReducedMotion ? 0 : delay,
         ease: [0.22, 1, 0.36, 1],
       }}
-      className={`group relative rounded-card border border-accent/20 bg-surface p-6 transition-colors hover:border-accent/55 ${className}`}
+      className={`group relative rounded-card border border-accent/20 bg-surface p-6 transition-colors hover:border-accent/60 ${className}`}
     >
       {/* Corner selection handles on hover */}
       <span

@@ -46,7 +46,7 @@ export function Toolkit() {
               {group.items.map((item) => (
                 <span
                   key={item}
-                  className="rounded-chip border border-line bg-bg px-3 py-1 font-body text-xs text-muted tabular-nums"
+                  className="rounded-chip border border-line bg-bg px-3 py-1 font-body text-xs text-muted tabular-nums transition-transform duration-200 hover:-translate-y-0.5 hover:scale-105 hover:border-accent/50 hover:text-text"
                 >
                   {item}
                 </span>
