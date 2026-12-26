@@ -8,14 +8,12 @@ import { Projects } from "@/components/projects";
 import { Experience } from "@/components/experience";
 import { Mantra } from "@/components/mantra";
 import { Toolkit } from "@/components/toolkit";
-import { Certifications } from "@/components/certifications";
 import { Contact } from "@/components/contact";
 import { Footer } from "@/components/footer";
 import { profile } from "@/content/profile";
 import { projects } from "@/content/projects";
 import { experience } from "@/content/experience";
 import { toolkitGroups } from "@/content/toolkit";
-import { certifications } from "@/content/certifications";
 
 export default function HomePage() {
   const navItems = [
@@ -40,7 +38,6 @@ export default function HomePage() {
         <Experience />
         <Mantra />
         <Toolkit />
-        <Certifications />
         <Contact />
       </main>
 
