@@ -46,12 +46,12 @@ const rawProjects: Project[] = [
     id: "recircuit",
     title: "ReCircuit",
     summary:
-      "Active build focused on smart, structured workflows and modern product architecture.",
+      "Hardware reuse platform featuring a BOM feasibility engine, component scanner, handover ledger, and e-waste dashboard.",
     problem:
-      "Complex multi-step workflows are hard to track, debug, and keep reliable as they scale.",
+      "Reusable electronic components often end up as e-waste because teams lack fast BOM matching, component tracking, and verified handover records.",
     role: "Builder — product architecture, interface, and core workflow logic.",
     approach:
-      "Designing a clean, modular canvas-style system with fast feedback loops and clear state boundaries.",
+      "Built an integrated workflow combining a BOM feasibility engine, component scanner, handover ledger, and e-waste dashboard.",
     outcome:
       "Currently in active development as the flagship build.",
     outcomeBadge: "Building now",
@@ -73,15 +73,15 @@ const rawProjects: Project[] = [
     id: "safepay",
     title: "SafePay",
     summary:
-      "Safety-first payment workflow concept designed for clarity, trust, and clear verification steps.",
+      "iQOO Hackathon 2026 submission—safety-first payment workflow designed for clarity, trust, and clear verification steps.",
     problem:
       "Users need transparent, friction-free checks before confirming sensitive financial actions.",
     role: "Developer & UI Designer — user flows, interface design, and prototyping.",
     approach:
       "Structured a step-by-step confirmation experience with clear status indicators and mobile-first layouts.",
     outcome:
-      "Delivered a clean, trustworthy payment interface focused on reducing user mistakes.",
-    outcomeBadge: "Verified flow",
+      "Submitted to iQOO Hackathon 2026 as a working safety-first payment prototype.",
+    outcomeBadge: "Hackathon",
     category: "Automation",
     tech: ["Web App", "UI/UX Design", "JavaScript", "Figma"],
     skills: {

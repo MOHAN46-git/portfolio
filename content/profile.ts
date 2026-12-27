@@ -46,7 +46,7 @@ const rawProfile: Profile = {
   role: "Agentic AI Engineer",
   pitch: "Designing reliable multi-agent systems that move from prototype to production.",
   summary:
-    "I am a Computer Science student passionate about building real-world digital products that solve practical problems for students and productivity-focused users. My journey into development started with curiosity and evolved into building responsive web and mobile applications using technologies like HTML, CSS, JavaScript, Bootstrap, Firebase, Flutter, and modern AI-assisted workflows. I enjoy transforming ideas into functional applications with clean UI, user-friendly experiences, and problem-solving approaches. I have worked on multiple student-focused systems including appointment booking platforms, finance management applications, academic tracking systems, and productivity tools.",
+    "I build full-stack and AI-integrated products that solve practical workflow problems with clean UI and dependable engineering. My work spans appointment booking platforms, hardware reuse tools, and automated web systems built with modern AI-assisted workflows.",
   availability: "open_to_work",
   location: "Chennai, TamilNadu, India",
   email: "mohanmohan200405@gmail.com",
@@ -57,15 +57,11 @@ const rawProfile: Profile = {
   reddit: "https://www.reddit.com/user/Mohanapriyan4506/?screen_view_count=1",
   resumeFile: "/resume.pdf",
   heroMetrics: [
-    { value: 4, suffix: "+", label: "Projects built" },
     { value: 3, suffix: "", label: "Internships" },
-    { value: 5, suffix: "+", label: "Certifications" },
+    { value: 4, suffix: "", label: "Projects" },
+    { value: 5, suffix: "", label: "Certifications" },
   ],
-  stats: [
-    { value: 18, suffix: "+", label: "Agents shipped" },
-    { value: 94, suffix: "%", label: "Eval pass rate" },
-    { value: 4, suffix: "+", label: "Years building AI" },
-  ],
+  stats: [],
 };
 
 export const profile = profileSchema.parse(rawProfile);

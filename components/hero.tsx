@@ -15,26 +15,26 @@ export function Hero() {
     <section className="relative flex min-h-screen w-full items-center overflow-hidden bg-transparent pt-24 pb-20">
       <HeroGrid />
 
-      {/* Subtle floating multiplayer cursors (3 on mobile, 4 on desktop) */}
+      {/* Subtle floating multiplayer cursors placed in empty outer space (never overlapping text/buttons) */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 mx-auto max-w-[1280px]"
+        className="pointer-events-none absolute inset-0 mx-auto max-w-[1440px]"
       >
         <AgentCursor
           label="ARCH"
-          className="absolute right-[10%] top-[24%] opacity-75"
+          className="absolute right-4 top-24 opacity-70 md:right-10 md:top-28"
         />
         <AgentCursor
           label="UI"
-          className="absolute left-[8%] bottom-[22%] opacity-65"
+          className="hidden sm:inline-flex absolute right-12 top-[48%] opacity-60 lg:right-16"
         />
         <AgentCursor
           label="AI"
-          className="absolute right-[18%] bottom-[16%] opacity-70"
+          className="absolute bottom-8 right-6 opacity-70 md:bottom-12 md:right-14"
         />
         <AgentCursor
           label="EVAL"
-          className="hidden md:inline-flex absolute right-[36%] top-[20%] opacity-60"
+          className="hidden lg:inline-flex absolute bottom-10 right-[24%] opacity-60"
         />
       </div>
 
@@ -54,9 +54,13 @@ export function Hero() {
               <span>{AVAILABILITY_LABELS[profile.availability]}</span>
             </div>
 
-            <h1 className="font-display text-[56px] uppercase leading-[0.98] tracking-tight text-text mix-blend-difference sm:text-[72px] lg:text-[92px]">
-              {profile.role}
+            <h1 className="font-display text-[56px] uppercase leading-[0.95] tracking-tight text-text mix-blend-difference sm:text-[78px] lg:text-[104px]">
+              {profile.name}
             </h1>
+
+            <p className="mt-3 font-display text-[26px] uppercase leading-[1.05] tracking-tight text-text/90 sm:text-[36px] lg:text-[44px]">
+              {profile.role}
+            </p>
 
             <p className="mt-6 max-w-xl font-body text-base leading-[1.6] text-muted md:text-lg">
               {profile.pitch}

@@ -11,7 +11,15 @@ export function Projects() {
   const prefersReducedMotion = useReducedMotion();
   const [activeProject, setActiveProject] = useState<Project | null>(null);
 
-  if (projects.length === 0) return null;
+  const visibleProjects = projects.filter(
+    (project) =>
+      project.id !== "next-build-slot" &&
+      project.title.trim().toLowerCase() !== "next build" &&
+      project.summary.trim().length > 0 &&
+      !project.summary.toLowerCase().includes("reserved slot")
+  );
+
+  if (visibleProjects.length === 0) return null;
 
   return (
     <section
@@ -24,7 +32,7 @@ export function Projects() {
         viewport={{ once: true, amount: 0.25 }}
         transition={{ duration: 0.55, ease: EASE }}
       >
-        <p className="text-xs font-medium uppercase tracking-widest text-accent">
+        <p className="text-xs font-medium uppercase tracking-widest text-muted">
           Projects
         </p>
         <h2 className="mt-2 font-display text-[36px] uppercase tracking-tight text-text md:text-[48px]">
@@ -33,7 +41,7 @@ export function Projects() {
       </motion.div>
 
       <div className="mt-10 divide-y divide-line border-y border-line">
-        {projects.map((project, index) => (
+        {visibleProjects.map((project, index) => (
           <motion.article
             key={project.id}
             initial={prefersReducedMotion ? false : { opacity: 0, y: 16 }}

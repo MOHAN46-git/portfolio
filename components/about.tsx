@@ -21,7 +21,7 @@ export function About() {
         viewport={{ once: true, amount: 0.25 }}
         transition={{ duration: 0.55, ease: EASE }}
       >
-        <p className="text-xs font-medium uppercase tracking-widest text-accent">
+        <p className="text-xs font-medium uppercase tracking-widest text-muted">
           About
         </p>
         <h2 className="mt-2 font-display text-[36px] uppercase tracking-tight text-text md:text-[48px]">
