@@ -15,26 +15,30 @@ export function Hero() {
     <section className="relative flex min-h-screen w-full items-center overflow-hidden bg-transparent pt-24 pb-20">
       <HeroGrid />
 
-      {/* Subtle floating multiplayer cursors placed in empty outer space (never overlapping text/buttons) */}
+      {/* Subtle scattered multiplayer cursors in empty outer space */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 mx-auto max-w-[1440px]"
       >
         <AgentCursor
           label="ARCH"
-          className="absolute right-4 top-24 opacity-70 md:right-10 md:top-28"
+          className="absolute right-[7%] top-[19%] -rotate-6 opacity-75 md:right-[11%] md:top-[22%]"
         />
         <AgentCursor
           label="UI"
-          className="hidden sm:inline-flex absolute right-12 top-[48%] opacity-60 lg:right-16"
+          className="hidden sm:inline-flex absolute right-[24%] top-[36%] rotate-3 opacity-60 lg:right-[27%]"
         />
         <AgentCursor
           label="AI"
-          className="absolute bottom-8 right-6 opacity-70 md:bottom-12 md:right-14"
+          className="absolute bottom-[14%] right-[9%] -rotate-3 opacity-70 md:bottom-[18%] md:right-[6%]"
         />
         <AgentCursor
           label="EVAL"
-          className="hidden lg:inline-flex absolute bottom-10 right-[24%] opacity-60"
+          className="hidden lg:inline-flex absolute bottom-[9%] right-[31%] rotate-6 opacity-55"
+        />
+        <AgentCursor
+          label="FLOW"
+          className="hidden xl:inline-flex absolute left-[3%] top-[16%] -rotate-12 opacity-50"
         />
       </div>
 
